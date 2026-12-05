@@ -1,0 +1,330 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-05T19:36:53Z",
+ "sources": {
+  "mjdta": {
+   "ok": true,
+   "source": "MJDTA (thejewellersassociation.org)",
+   "url": "https://www.thejewellersassociation.org/",
+   "fetchedAt": "2026-12-05T19:36:46Z",
+   "data": {
+    "values": {
+     "g22": 12100.0,
+     "g18": 9905.0,
+     "g14": 7935.0,
+     "silver_g": 175.0
+    },
+    "diff": {
+     "g22": 445.0,
+     "g18": 365.0,
+     "g14": 285.0,
+     "silver_g": 0.0
+    },
+    "updateText": "05/12/2026 Morning 09:48 AM",
+    "updatedAt": "2026-12-05T09:48:00+05:30",
+    "session": "Morning"
+   }
+  },
+  "cwja": {
+   "ok": true,
+   "source": "CWJA (cwja.org.in)",
+   "url": "https://cwja.org.in/",
+   "fetchedAt": "2026-12-05T19:36:47Z",
+   "data": {
+    "values": {
+     "g22": 12100.0,
+     "g18": 9905.0,
+     "g14": null,
+     "silver_g": 175.0
+    },
+    "updatedAt": "2026-12-05T09:48:16+05:30"
+   }
+  },
+  "ibja": {
+   "ok": true,
+   "source": "IBJA (ibjarates.com)",
+   "url": "https://ibjarates.com/",
+   "fetchedAt": "2026-12-05T19:36:47Z",
+   "data": {
+    "date": "2026-12-04",
+    "am": {
+     "g999": 125242.0,
+     "g995": 124741.0,
+     "g916": 114722.0,
+     "g750": 93932.0,
+     "g585": 73267.0,
+     "s999": 150659.0,
+     "p999": 48605.0
+    },
+    "pm": {
+     "g999": 125747.0,
+     "g995": 125244.0,
+     "g916": 115184.0,
+     "g750": 94310.0,
+     "g585": 73562.0,
+     "s999": 151276.0,
+     "p999": 47450.0
+    },
+    "history": {
+     "am": [
+      {
+       "date": "2026-12-04",
+       "g999": 125242.0,
+       "g995": 124741.0,
+       "g916": 114722.0,
+       "g750": 93932.0,
+       "g585": 73267.0,
+       "s999": 150659.0,
+       "p999": 48605.0
+      },
+      {
+       "date": "2026-12-03",
+       "g999": 126025.0,
+       "g995": 125520.0,
+       "g916": 115439.0,
+       "g750": 94519.0,
+       "g585": 73725.0,
+       "s999": 156609.0,
+       "p999": 48220.0
+      },
+      {
+       "date": "2026-12-02",
+       "g999": 123996.0,
+       "g995": 123500.0,
+       "g916": 113580.0,
+       "g750": 92997.0,
+       "g585": 72538.0,
+       "s999": 150271.0,
+       "p999": 48184.0
+      },
+      {
+       "date": "2026-12-01",
+       "g999": 124006.0,
+       "g995": 123509.0,
+       "g916": 113589.0,
+       "g750": 93005.0,
+       "g585": 72544.0,
+       "s999": 150616.0,
+       "p999": 48340.0
+      }
+     ],
+     "pm": [
+      {
+       "date": "2026-12-04",
+       "g999": 125747.0,
+       "g995": 125244.0,
+       "g916": 115184.0,
+       "g750": 94310.0,
+       "g585": 73562.0,
+       "s999": 151276.0,
+       "p999": 47450.0
+      },
+      {
+       "date": "2026-12-03",
+       "g999": 127695.0,
+       "g995": 127184.0,
+       "g916": 116969.0,
+       "g750": 95771.0,
+       "g585": 74702.0,
+       "s999": 159509.0,
+       "p999": 48120.0
+      },
+      {
+       "date": "2026-12-02",
+       "g999": 124933.0,
+       "g995": 124433.0,
+       "g916": 114439.0,
+       "g750": 93700.0,
+       "g585": 73086.0,
+       "s999": 152062.0,
+       "p999": 46887.0
+      },
+      {
+       "date": "2026-12-01",
+       "g999": 125271.0,
+       "g995": 124769.0,
+       "g916": 114748.0,
+       "g750": 93953.0,
+       "g585": 73284.0,
+       "s999": 153350.0,
+       "p999": 49435.0
+      }
+     ]
+    },
+    "units": {
+     "gold": "10g",
+     "silver": "kg",
+     "platinum": "10g"
+    },
+    "fromHistory": true
+   }
+  },
+  "mcx_gold": {
+   "ok": true,
+   "source": "mcxlive.org",
+   "url": "https://mcxlive.org/gold/",
+   "fetchedAt": "2026-12-05T19:36:49Z",
+   "data": {
+    "contract": "05 Feb 2027",
+    "expiry": "2027-02-05",
+    "asOf": "2026-12-06T01:06:03+05:30",
+    "lastTrade": "2026-12-04T23:54:00+05:30",
+    "marketStatus": "Closed",
+    "ltp": 130159.0,
+    "change": 459.0,
+    "changePct": 0.35,
+    "prevClose": 129700.0,
+    "high": 130630.0,
+    "low": 126050.0,
+    "open": 127919.0,
+    "unit": "10g"
+   }
+  },
+  "mcx_silver": {
+   "ok": true,
+   "source": "mcxlive.org",
+   "url": "https://mcxlive.org/silver/",
+   "fetchedAt": "2026-12-05T19:36:50Z",
+   "data": {
+    "contract": "05 Mar 2027",
+    "expiry": "2027-03-05",
+    "asOf": "2026-12-06T01:06:07+05:30",
+    "lastTrade": "2026-12-04T23:54:00+05:30",
+    "marketStatus": "Closed",
+    "ltp": 162101.0,
+    "change": -699.0,
+    "changePct": -0.43,
+    "prevClose": 162800.0,
+    "high": 163273.0,
+    "low": 153113.0,
+    "open": 158900.0,
+    "unit": "kg"
+   }
+  },
+  "spot_xau": {
+   "ok": true,
+   "source": "gold-api.com",
+   "url": "https://api.gold-api.com/price/XAU",
+   "fetchedAt": "2026-12-05T19:36:52Z",
+   "data": {
+    "usdPerOz": 3795.149902,
+    "updatedAt": "2026-12-05T19:36:47Z"
+   }
+  },
+  "spot_xag": {
+   "ok": true,
+   "source": "gold-api.com",
+   "url": "https://api.gold-api.com/price/XAG",
+   "fetchedAt": "2026-12-05T19:36:52Z",
+   "data": {
+    "usdPerOz": 46.3535,
+    "updatedAt": "2026-12-05T19:36:46Z"
+   }
+  },
+  "fx_USDINR": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/USDINR=X",
+   "fetchedAt": "2026-12-05T19:36:52Z",
+   "data": {
+    "rate": 92.98,
+    "updatedAt": "2026-12-05T03:30:05Z",
+    "prevClose": 92.874
+   }
+  },
+  "fx_MYRINR": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/MYRINR=X",
+   "fetchedAt": "2026-12-05T19:36:52Z",
+   "data": {
+    "rate": 22.19,
+    "updatedAt": "2026-12-05T03:58:11Z",
+    "prevClose": 22.281
+   }
+  },
+  "fx_GBPINR": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/GBPINR=X",
+   "fetchedAt": "2026-12-05T19:36:52Z",
+   "data": {
+    "rate": 120.7438,
+    "updatedAt": "2026-12-05T03:30:05Z",
+    "prevClose": 120.4279
+   }
+  },
+  "fx_SGDINR": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/SGDINR=X",
+   "fetchedAt": "2026-12-05T19:36:52Z",
+   "data": {
+    "rate": 71.762,
+    "updatedAt": "2026-12-04T21:48:10Z",
+    "prevClose": 71.752
+   }
+  },
+  "fx_EURINR": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/EURINR=X",
+   "fetchedAt": "2026-12-05T19:36:52Z",
+   "data": {
+    "rate": 100.6509,
+    "updatedAt": "2026-12-05T03:30:05Z",
+    "prevClose": 100.4927
+   }
+  },
+  "fx_AEDINR": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/AEDINR=X",
+   "fetchedAt": "2026-12-05T19:36:52Z",
+   "data": {
+    "rate": 25.266,
+    "updatedAt": "2026-12-04T22:58:11Z",
+    "prevClose": 25.24
+   }
+  },
+  "fx_SGDMYR": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/SGDMYR=X",
+   "fetchedAt": "2026-12-05T19:36:53Z",
+   "data": {
+    "rate": 3.2318,
+    "updatedAt": "2026-12-04T21:48:10Z",
+    "prevClose": 3.2193
+   }
+  },
+  "fx_GBPMYR": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/GBPMYR=X",
+   "fetchedAt": "2026-12-05T19:36:53Z",
+   "data": {
+    "rate": 5.438,
+    "updatedAt": "2026-12-04T21:48:10Z",
+    "prevClose": 5.4048
+   }
+  },
+  "erapi": {
+   "ok": true,
+   "source": "open.er-api.com",
+   "url": "https://open.er-api.com/v6/latest/USD",
+   "fetchedAt": "2026-12-05T19:36:53Z",
+   "data": {
+    "usdRates": {
+     "INR": 93.068061,
+     "MYR": 4.185888,
+     "GBP": 0.770747,
+     "SGD": 1.295319,
+     "EUR": 0.923803,
+     "AED": 3.6725
+    },
+    "updatedAt": "2026-12-05T00:02:31Z"
+   }
+  }
+ }
+}
